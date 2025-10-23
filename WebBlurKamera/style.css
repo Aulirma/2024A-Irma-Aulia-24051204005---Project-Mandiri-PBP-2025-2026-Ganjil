@@ -1,0 +1,477 @@
+
+body {
+    font-family: 'Poppins', sans-serif;
+    padding-top: 80px;
+    background-color: #f8f9fa;
+}
+
+.wadah-kustom {
+    max-width: 1400px;
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+/* navbar */
+.navbar {
+    background-color: #fff;
+    transition: background-color 0.3s ease-in-out;
+    padding: 1rem 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.navbar-brand {
+    font-weight: 600;
+    font-size: 1.5rem;
+    color: #333;
+}
+.navbar-brand img {
+    margin-top: -5px;
+}
+.nav-link {
+    color: #555;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+.nav-link:hover, .nav-link.active {
+    color: #007bff;
+}
+.dropdown-menu {
+    border: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.navbar-scrolled {
+    background-color: #2C2C2C;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: background-color 0.4s ease-in-out;
+}
+.navbar-scrolled .navbar-brand, .navbar-scrolled .nav-link {color: #fff;}
+.navbar-scrolled .bi-person {fill: #fff;}
+.navbar-scrolled .nav-link:hover {color: #cccccc;}
+
+/* Carousel */
+#hero-carousel-section {
+    position: relative;
+    color: #fff;
+}
+.carousel-item {
+    height: 100vh;
+    min-height: 500px;
+}
+.carousel-item img {
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.6);
+}
+.carousel-caption {
+    bottom: 25%;
+    left: 10%;
+    right: auto;
+    width: 80%;
+}
+.hero-title {
+    font-size: 4rem;
+    font-weight: 700;
+    color: #fff;
+}
+.hero-subtitle {
+    font-size: 1.25rem;
+    font-weight: 300;
+    margin-bottom: 2rem;
+}
+.hero-button {
+    border-radius: 0;
+    padding: 1rem 2.5rem;
+    font-weight: 600;
+}
+
+/* produk terkini */
+.section-title {
+    font-family: 'Times New Roman', serif;
+    font-weight: bold;
+    font-size: 2.5rem;
+    color: #212529;
+}
+.slider-container {
+    position: relative;
+    overflow: hidden; 
+}
+.product-slider {
+    display: flex;
+    overflow-x: auto;
+    padding-bottom: 1.5rem;
+    gap: 1.5rem; 
+    scroll-snap-type: x mandatory;
+}
+.product-slider::-webkit-scrollbar {
+    display: none;
+}
+.product-card {
+    flex: 0 0 22%;
+    min-width: 280px;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    scroll-snap-align: start;
+}
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+.product-image-container {
+    background-color: #f0f0f0;
+}
+.product-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+.product-info {
+    padding: 1.25rem;
+}
+.product-name {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 0.25rem;
+}
+.product-specs {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin-bottom: 1rem;
+}
+.product-price {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #007bff;
+    margin-bottom: 1.25rem;
+}
+.btn-rent {
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    color: #333;
+    font-weight: 500;
+    transition: background-color 0.3s, color 0.3s;
+}
+.btn-rent:hover {
+    background-color: #333;
+    color: #fff;
+    border-color: #333;
+}
+
+/* koleksi kami */
+.kartu-kategori {
+    display: block;
+    position: relative;
+    height: 350px;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+    text-decoration: none;
+    transition: transform 0.3s ease, box-shadow 0.4s ease;
+}
+.kartu-kategori:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+.gambar-latar-kategori {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease-out;
+}
+.kartu-kategori:hover .gambar-latar-kategori {
+    transform: scale(1.05);
+}
+.gradasi-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+.gradasi-terang {
+    background: linear-gradient(to top, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0) 100%);
+}
+.konten-kategori {
+    position: relative;
+    z-index: 2;
+    color: #333;
+    height: 100%;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; 
+    align-items: flex-start;
+}
+.konten-kategori.teks-putih {
+    color: #fff;
+}
+.ikon-kategori {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+.judul-kategori {
+    font-weight: 600;
+    font-size: 1.5rem;
+    margin-bottom: 0.25rem;
+}
+.deskripsi-kategori {
+    font-weight: 300;
+}
+
+/* galeri foto */
+.wadah-galeri {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 250px;
+    gap: 1rem;
+}
+.item-galeri {
+    overflow: hidden;
+    border-radius: 1rem;
+}
+.item-galeri img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease-out;
+}
+.item-galeri img:hover {
+    transform: scale(1.05);
+}
+
+/* footer */
+.footer-utama {
+    background-color: #2C2C2C;
+    color: #fff;
+    padding-top: 3.5rem;
+}
+.teks-abu {
+    color: #A9A9A9;
+    font-size: 0.9rem;
+}
+.daftar-tanpa-gaya {
+    list-style: none;
+    padding-left: 0;
+}
+.tautan-footer {
+    color: #A9A9A9;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.tautan-footer:hover {color: #fff;}
+.tautan-sosmed {
+    color: #A9A9A9;
+    font-size: 1.25rem;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+.tautan-sosmed:hover {
+    color: #fff;
+    transform: translateY(-2px);
+}
+.info-kontak {
+    display: flex;
+    align-items: flex-start;
+}
+.info-kontak i {margin-top: 4px;}
+.footer-copyright {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1.5rem 0;
+    margin-top: 2rem;
+    text-align: center;
+}
+
+/* sewa ip */
+.judul-halaman {
+    font-family: 'Times New Roman', serif;
+    font-weight: bold;
+    font-size: 3rem;
+}
+.subjudul-halaman {
+    color: #6c757d;
+    font-size: 1.1rem;
+}
+.kartu-produk-gelap {
+    background-color: #212529;
+    color: #fff;
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.kartu-produk-gelap:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+.kartu-produk-gelap .gambar-produk {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+.kartu-produk-gelap .info-produk {padding: 1.5rem;}
+.kartu-produk-gelap .nama-produk {font-weight: 600;}
+.kartu-produk-gelap .spek-produk {
+    color: #A9A9A9;
+    font-size: 0.9rem;
+    min-height: 40px;
+}
+.kartu-produk-gelap .harga-produk {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #0d6efd;
+    margin-bottom: 1.5rem;
+}
+.kartu-produk-gelap .unit-harga {
+    color: #A9A9A9;
+    font-size: 0.9rem;
+    font-weight: 400;
+    margin-left: 0.25rem;
+}
+.tombol-sewa-gelap {
+    background-color: #343a40;
+    color: #fff;
+    border: 1px solid #495057;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+.tombol-sewa-gelap:hover {background-color: #495057;}
+
+/* sewa kamera */
+.judul-kategori-produk {
+    font-family: 'Times New Roman', serif;
+    font-weight: normal;
+    font-size: 2rem;
+    margin-top: 3rem;
+}
+.pemisah-kategori {
+    margin-bottom: 2rem;
+    border-top: 1px solid #dee2e6;
+}
+.kartu-produk-putih {
+    background-color: #fff;
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #f0f0f0;
+}
+.kartu-produk-putih:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+.kartu-produk-putih .gambar-produk {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+.kartu-produk-putih .info-produk {padding: 1.5rem;}
+.kartu-produk-putih .nama-produk {
+    font-weight: 600;
+    color: #212529;
+}
+.kartu-produk-putih .spek-produk {
+    color: #6c757d;
+    font-size: 0.9rem;
+    min-height: 40px;
+}
+.kartu-produk-putih .harga-produk {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #0d6efd;
+    margin-bottom: 1.5rem;
+}
+.kartu-produk-putih .unit-harga {
+    color: #6c757d;
+    font-size: 0.9rem;
+    font-weight: 400;
+    margin-left: 0.25rem;
+}
+.wadah-slider-kategori {
+    overflow-x: auto;
+    padding-bottom: 1.5rem;
+}
+.wadah-slider-kategori::-webkit-scrollbar {display: none;}
+.wadah-slider-kategori .col-lg-4 {
+    flex: 0 0 32%;
+    min-width: 300px;
+}
+
+/* Studio Photo */
+.kartu-paket-studio {
+    background-color: #fff;
+    border-radius: 1rem;
+    overflow: hidden;
+    border: 1px solid #f0f0f0;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.kartu-paket-studio:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+.kartu-paket-studio .gambar-paket {width: 100%;}
+.kartu-paket-studio .info-paket {padding: 2rem 1.5rem;}
+.kartu-paket-studio .nama-paket {
+    font-weight: 600;
+    color: #212529;
+    font-size: 1.25rem;
+}
+.kartu-paket-studio .durasi-paket {
+    color: #6c757d;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+.kartu-paket-studio .harga-paket {
+    font-weight: 700;
+    font-size: 2.5rem;
+    color: #0d6efd;
+    margin-bottom: 1.5rem;
+}
+.kartu-paket-studio .daftar-fitur {
+    list-style: none;
+    padding-left: 0;
+    text-align: left;
+    margin-bottom: 2rem;
+    color: #495057;
+}
+.kartu-paket-studio .daftar-fitur li {margin-bottom: 0.75rem;}
+.kartu-paket-studio .daftar-fitur i {
+    color: #0d6efd;
+    margin-right: 0.5rem;
+}
+.tombol-pesan {
+    background-color: #212529;
+    color: #fff;
+    border: none;
+    font-weight: 500;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+.tombol-pesan:hover {background-color: #495057;}
+
+/* kembali ke atas */
+.tombol-kembali-atas {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #0368ff;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    z-index: 1000;
+    transition: opacity 0.3s, visibility 0.3s;
+}
+.tombol-kembali-atas.tampil {display: flex;}
